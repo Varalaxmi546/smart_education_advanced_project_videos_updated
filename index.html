@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Education - AI Learning Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Smart<span>Edu</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Smart Education System</h1>
+      <h2>AI Powered Personalized Learning Platform</h2>
+      <p>
+        SmartEdu is a modern learning website that goes beyond normal video, quiz and practice platforms.
+        It analyzes student performance, detects weak topics, recommends subject videos, generates adaptive
+        quizzes and gives real-time progress insights.
+      </p>
+      <button onclick="scrollToFeatures()">Explore Unique Features</button>
+    </div>
+    <div class="hero-card">
+      <h3>Today’s Learning Insight</h3>
+      <p><b>Strong:</b> DBMS Concepts</p>
+      <p><b>Weak:</b> Java Arrays</p>
+      <p><b>Suggested Path:</b> Easy → Medium → Hard</p>
+      <div class="progress-wrap">
+        <div class="progress-bar" style="width:78%">78%</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <h2 class="section-title">Extra & Different Features</h2>
+    <p class="section-subtitle">Click any feature to view detailed explanation, smart suggestions and video resources.</p>
+
+    <div class="feature-grid">
+      <div class="feature-card" onclick="showFeature('learning')">🧠 Personalized Learning Path</div>
+      <div class="feature-card" onclick="showFeature('dashboard')">📊 Smart Analytics Dashboard</div>
+      <div class="feature-card" onclick="showFeature('doubt')">💡 Automatic Doubt Detection</div>
+      <div class="feature-card" onclick="showFeature('quiz')">📝 AI Quiz Generation</div>
+      <div class="feature-card" onclick="showFeature('practice')">📚 Practice Sheets Feedback</div>
+      <div class="feature-card" onclick="showFeature('reminder')">⏰ Learning Reminders</div>
+      <div class="feature-card" onclick="showFeature('teacher')">👩‍🏫 Teacher Interaction</div>
+      <div class="feature-card" onclick="showFeature('game')">🏆 Gamification</div>
+      <div class="feature-card" onclick="showFeature('career')">🚀 Career Recommendation</div>
+      <div class="feature-card" onclick="showFeature('offline')">🌐 Offline Mode</div>
+    </div>
+
+    <div id="featureDetails" class="details-box">
+      <h2>Select a Feature</h2>
+      <p>Feature explanation will appear here with suggested videos and project-worthy points.</p>
+    </div>
+  </section>
+
+  <section id="dashboard" class="section dark-section">
+    <h2 class="section-title">Student Performance Dashboard</h2>
+    <div class="dashboard-grid">
+      <div class="dash-card"><h3>Java</h3><div class="meter"><span style="width:55%"></span></div><p>Needs improvement in Arrays and OOP.</p></div>
+      <div class="dash-card"><h3>DBMS</h3><div class="meter"><span style="width:85%"></span></div><p>Strong in SQL and ER diagrams.</p></div>
+      <div class="dash-card"><h3>Python</h3><div class="meter"><span style="width:72%"></span></div><p>Good progress in basics.</p></div>
+      <div class="dash-card"><h3>Web Development</h3><div class="meter"><span style="width:66%"></span></div><p>Practice more JavaScript projects.</p></div>
+    </div>
+  </section>
+
+  <section id="quiz" class="section">
+    <h2 class="section-title">Adaptive Quiz</h2>
+    <div class="quiz-box">
+      <h3 id="question">Question will appear here</h3>
+      <div id="options"></div>
+      <button onclick="nextQuestion()">Next Question</button>
+      <p id="quizResult"></p>
+    </div>
+  </section>
+
+  <section class="section ai-mentor">
+    <h2 class="section-title">AI Doubt & Subject Suggestion Bar</h2>
+    <input type="text" id="doubtInput" placeholder="Type your subject or doubt: java arrays, dbms, python, web..." />
+    <button onclick="askMentor()">Ask Smart Mentor</button>
+    <div id="mentorReply" class="mentor-reply"></div>
+  </section>
+
+  <section class="section badges">
+    <h2 class="section-title">Achievements & Motivation</h2>
+    <div class="badge-row">
+      <div>🏆 Java Champion</div>
+      <div>🔥 Quiz Master</div>
+      <div>🌟 Consistency Star</div>
+      <div>🚀 Fast Learner</div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h3>SmartEdu</h3>
+    <p>Unlike traditional education platforms, SmartEdu uses AI-like personalization, adaptive quizzes, doubt detection and real-time analytics to improve student learning outcomes.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
